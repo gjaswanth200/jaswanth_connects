@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin | Jaswanth Connects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="block">
+    <h2>Edit website content</h2>
+    <p>Enter your admin key, load the content, edit the JSON, then save. The website updates immediately.</p>
+    <label>Admin key <input id="key" type="password"></label>
+    <p><button id="load">Load content</button> <button id="save">Save changes</button> <button id="msgs">Show messages</button></p>
+    <textarea id="json" rows="22" spellcheck="false"></textarea>
+    <p id="status" class="note" aria-live="polite"></p>
+  </main>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    const h = () => ({ 'Content-Type': 'application/json', 'x-admin-key': $('key').value });
+    $('load').onclick = async () => {
+      const r = await fetch('/api/content');
+      $('json').value = JSON.stringify(await r.json(), null, 2);
+      $('status').textContent = 'Loaded.';
+    };
+    $('save').onclick = async () => {
+      let data;
+      try { data = JSON.parse($('json').value); } catch { return $('status').textContent = 'Invalid JSON. Check commas and quotes.'; }
+      const r = await fetch('/api/content', { method: 'PUT', headers: h(), body: JSON.stringify(data) });
+      $('status').textContent = r.ok ? 'Saved.' : 'Not saved. Check your admin key.';
+    };
+    $('msgs').onclick = async () => {
+      const r = await fetch('/api/messages', { headers: h() });
+      $('json').value = r.ok ? JSON.stringify(await r.json(), null, 2) : '';
+      $('status').textContent = r.ok ? 'Showing messages. Click Load content to go back.' : 'Check your admin key.';
+    };
+  </script>
+</body>
+</html>

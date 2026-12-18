@@ -1,0 +1,21 @@
+{
+  "brand": "Jaswanth Connects",
+  "name": "Jaswanth",
+  "headline": "I teach DSA so it clicks, and market businesses so they get found.",
+  "about": "I'm Jaswanth, a CSE student at Amity University Bengaluru. Through Jaswanth Connects I tutor data structures and algorithms in C++, and I run digital marketing for local businesses.",
+  "email": "gandivalasajaswanth68@gmail.com",
+  "tutoring": {
+    "title": "DSA tutoring",
+    "text": "Learn from zero with C++, worked examples and interview-style practice.",
+    "topics": ["Arrays and strings", "Recursion", "Linked lists", "Stacks and queues", "Trees", "Sorting and searching"]
+  },
+  "services": [
+    { "title": "Social media management", "text": "Content plans, reels and posting for Instagram and YouTube." },
+    { "title": "Promo content", "text": "Scripts and short videos that show a business's best side." },
+    { "title": "Local reach", "text": "Profiles and campaigns that help nearby customers find you." }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://instagram.com/" },
+    { "label": "YouTube", "url": "https://youtube.com/" }
+  ]
+}

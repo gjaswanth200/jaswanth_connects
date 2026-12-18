@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jaswanth Connects | DSA tutor and digital marketer</title>
+  <meta name="description" content="DSA tutoring and digital marketing for businesses by Jaswanth.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#top" id="brand">Jaswanth Connects</a>
+    <nav>
+      <a href="#tutoring">Tutoring</a>
+      <a href="#services">Marketing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1 id="headline"></h1>
+      <p id="about" class="lead"></p>
+      <div class="search" aria-label="Binary search demo">
+        <div class="cells" id="cells"></div>
+        <form id="searchForm">
+          <label for="target">Find a number</label>
+          <input id="target" type="number" min="1" max="29" value="23">
+          <button type="submit">Run binary search</button>
+        </form>
+        <p id="searchNote" class="note" aria-live="polite">Each step halves what's left. This is what I teach.</p>
+      </div>
+    </section>
+
+    <section id="tutoring" class="block">
+      <h2 id="tTitle"></h2>
+      <p id="tText"></p>
+      <ul id="topics" class="topics"></ul>
+    </section>
+
+    <section id="services" class="block">
+      <h2>Digital marketing for businesses</h2>
+      <div id="serviceList" class="services"></div>
+    </section>
+
+    <section id="contact" class="block">
+      <h2>Work with me</h2>
+      <p>Email <a id="mail" href="#"></a> or send a message here.</p>
+      <form id="contactForm" class="contact">
+        <label>Name <input name="name" required></label>
+        <label>Email <input name="email" type="email" required></label>
+        <label>Message <textarea name="message" rows="4" required></textarea></label>
+        <button type="submit">Send message</button>
+        <p id="formNote" class="note" aria-live="polite"></p>
+      </form>
+      <p id="links" class="links"></p>
+    </section>
+  </main>
+
+  <footer><span id="foot"></span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
